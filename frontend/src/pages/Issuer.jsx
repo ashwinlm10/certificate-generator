@@ -24,7 +24,7 @@ function Issuer() {
         passMark
       }, token)
 
-      console.log(response.data)
+      // console.log(response.data)
       alert('Certificate created!')
 
     } catch (error) {
