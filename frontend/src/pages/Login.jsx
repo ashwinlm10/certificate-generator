@@ -11,6 +11,8 @@ function Login() {
   const navigate = useNavigate()
 
   const handleLogin = async () => {
+    console.log('button clicked')
+    console.log(email, password)
     try {
       const response = await loginUser({ email, password })
 
